@@ -1,0 +1,16 @@
+How Nava OS stopped running everything as root. A closer look at users and permissions: services that run as an ordinary user, dropping privileges in the right order, device access by group — and three real bugs we found along the way.
+
+0:00 Users & permissions
+0:07 Root no more
+0:22 Dropping privileges
+0:40 Devices, by group
+0:59 A private place for every user
+1:15 Three bugs we found
+1:37 A word from us: Developer Preview
+1:50 Root only where it has to be
+
+Code shown is from nava-init (src/init); comments translated.
+
+Developer Preview preorders are open: https://www.navaos.site/preorder/ — details and terms on the page.
+
+#NavaOS #Linux #Rust #Security

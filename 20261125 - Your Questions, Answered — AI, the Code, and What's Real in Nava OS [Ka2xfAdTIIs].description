@@ -1,0 +1,16 @@
+Straight answers to the questions we've been getting.
+
+Nava OS is an operating system in active development. It runs on the Linux kernel; everything above it — init, services, packages, compositor, apps — is our own. We use AI tools to help write code, like a lot of developers do today. What gets built, how it should work and whether it's ready to ship is decided by us. It boots on a real laptop, it's covered by tests, and every design decision is written down.
+
+0:00 Your questions
+0:06 Is Nava OS just AI slop?
+0:21 Do you use AI?
+0:37 Is it real, or just renders?
+0:51 Did you write your own kernel?
+1:05 Why should I trust you?
+1:20 What is the Developer Preview?
+1:34 What happens now?
+
+Trailers and "closer look" episodes show design concepts and are labeled as such. Screenshots marked REAL SYSTEM are from the actual build, unedited.
+
+#NavaOS #Linux #Rust

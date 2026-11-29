@@ -1,0 +1,14 @@
+Every operating system has its ghosts. This Halloween, a look at what really happens at PID 1 in Nava OS — zombie processes, services that rise from the dead, and the one that finally gets to rest.
+
+0:00 A night at PID 1
+0:06 Zombies are real
+0:15 nava-init lays them to rest
+0:24 Services rise from the dead
+0:36 …unless it really wants to rest
+0:42 Happy Halloween
+
+All of it is real: code shown is from nava-init (src/init), comments translated.
+
+Developer Preview preorders are open: https://www.navaos.site/ — details and terms on the page.
+
+#NavaOS #Halloween #Linux #Rust

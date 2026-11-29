@@ -1,0 +1,31 @@
+You saw the concept. Now, build on it.
+
+The Nava OS Developer Preview arrives in December 2026 — a first build for developers: build it from source, boot it, write services, package and ship apps.
+
+0:00 Intro
+0:10 Build & boot
+0:22 Services
+0:34 Packages & signed repos
+0:46 Wayland apps
+0:56 Tests & docs
+1:08 What's next (2027 roadmap)
+1:55 December 2026
+
+IN THE DEVELOPER PREVIEW
+• Build the whole OS with one script — kernel, init, compositor, disk image
+• Boots to a shell in 1.55 s (QEMU/KVM), runs from a USB stick on real UEFI hardware
+• Own init: services in a simple key = value format, restart policies, dependencies, crash-loop protection
+• navactl — service status and control
+• navapkg — reproducible packages, SHA-256 integrity checks, HTTPS repositories with Ed25519-signed indexes
+• Own Wayland compositor written from scratch in Rust — your app gets tiled automatically
+• nava-design — colors, spacing, type and motion as code, with WCAG contrast checked by tests
+• 298 tests across the workspace, 55 architecture decisions documented
+
+WHAT'S NEXT (design concepts — not in the Developer Preview)
+Control Center · Window hints · Clipboard history · Command bar actions · Rewind · Deep focus · Living wallpaper
+
+Early build: no Wi-Fi, sound or GPU acceleration yet — wired network, keyboard, mouse and the desktop work.
+
+Turn on notifications to know when the build drops.
+
+#NavaOS #operatingsystem #developerpreview #rust #wayland #linux #osdev

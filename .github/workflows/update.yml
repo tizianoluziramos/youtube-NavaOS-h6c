@@ -1,0 +1,62 @@
+name: Update NavaOS Archive
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: navaos-archive
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -U "yt-dlp[default]"
+
+      - name: Update archive
+        run: |
+          yt-dlp \
+            --js-runtimes node \
+            --ignore-errors \
+            --continue \
+            --download-archive "full-archive.txt" \
+            --write-info-json \
+            --write-playlist-metafiles \
+            --write-description \
+            --write-all-thumbnails \
+            --embed-metadata \
+            --embed-thumbnail \
+            --embed-chapters \
+            --embed-info-json \
+            --mtime \
+            -f "bv*+ba/b" \
+            --merge-output-format mkv \
+            --windows-filenames \
+            -o "%(upload_date)s - %(title)s [%(id)s].%(ext)s" \
+            "https://www.youtube.com/playlist?list=UUC0hyWK6lRPvfLe7bqH5UhA"
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "Archive is up to date."
+          else
+            git commit -m "Update NavaOS archive"
+            git push
+          fi

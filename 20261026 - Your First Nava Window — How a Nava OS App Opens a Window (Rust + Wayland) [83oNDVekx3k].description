@@ -1,0 +1,17 @@
+How does an app open a window on Nava OS? No framework, no magic — just Rust and Wayland. We walk through nava-demo, the app we use to test the system, step by step.
+
+0:00 Your first Nava window
+0:07 Connect to the compositor
+0:23 Ask for a window
+0:39 Share a buffer
+0:55 Paint every pixel
+1:11 Frames
+1:26 Use the system's colors (nava-design)
+1:38 A word from us: Developer Preview
+1:51 Recap
+
+Code shown is condensed from nava-demo (src/demo/src/main.rs); comments are translated.
+
+Developer Preview preorders are open at https://www.navaos.site/preorder/ — details and terms on the page.
+
+#NavaOS #Rust #Wayland

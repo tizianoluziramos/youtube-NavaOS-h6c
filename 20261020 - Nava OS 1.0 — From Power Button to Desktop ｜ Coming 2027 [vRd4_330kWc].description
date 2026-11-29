@@ -1,0 +1,16 @@
+Nava OS 1.0 — from power button to desktop. Developer Preview: December 2026.
+
+You press the power button, and a moment later the desktop is there. Here's everything that happens in between: firmware, the Linux kernel, our own init written in Rust, services, the compositor, and finally the desktop.
+
+0:00 Power on
+0:10 Firmware: no bootloader
+0:25 Linux kernel 6.12 LTS
+0:45 nava-init (Rust)
+1:05 Services & restarts
+1:25 Our own Wayland compositor
+1:42 Desktop
+1:57 Nava OS
+
+The desktop at the end is a rendered recreation of the current Nava OS build. Boot time (1.55 s to a ready shell) and frame time (2.42 ms) were measured on that build in QEMU.
+
+#NavaOS #Linux #RustLang
